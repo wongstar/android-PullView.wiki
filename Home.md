@@ -1,6 +1,6 @@
 Welcome to the android-PullView wiki!
 
-
+![](https://github.com/wongstar/android-PullView/blob/master/screen.png)
 How to Use it
 
 `android:id="@+id/two"`
